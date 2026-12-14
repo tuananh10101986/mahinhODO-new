@@ -1,4 +1,3 @@
-yaml
 name: Build APK
 on:
   push:
@@ -21,3 +20,4 @@ jobs:
         with:
           name: SpeedoApp-apk
           path: SpeedoApp/app/build/outputs/apk/debug/app-debug.apk
+
